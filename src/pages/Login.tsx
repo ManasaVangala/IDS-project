@@ -157,7 +157,7 @@ export const Login = () => {
               onClick={() => { bypassLogin(); navigate('/'); }}
               className="text-indigo-400 hover:text-indigo-300 underline mt-2"
             >
-              Skip login / Mock Admin (Viva Mode)
+              Skip login / Admin access
             </button>
           </div>
         </div>

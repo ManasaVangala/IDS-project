@@ -71,3 +71,69 @@ export default defineConfig([
   },
 ])
 ```
+
+
+
+# 🛡️ Intrusion Detection System (IDS)
+
+A Machine Learning-powered Intrusion Detection System that analyzes network traffic and classifies it as **Normal** or **Malicious**. The application provides an intuitive web interface for predicting network attacks using a trained ML model.
+
+## 🚀 Live Demo
+
+🔗 https://ids-project-flame.vercel.app
+
+## ✨ Features
+
+- Detects malicious network traffic using Machine Learning
+- User-friendly web interface
+- Real-time prediction results
+- Fast and responsive design
+- Interactive prediction dashboard
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- TypeScript
+- Vite
+- HTML
+- CSS
+
+### Machine Learning
+- Python
+- Scikit-learn
+- Pandas
+- NumPy
+
+## 📌 How It Works
+
+1. User enters the required network traffic parameters.
+2. The input is processed and sent to the prediction model.
+3. The trained Machine Learning model analyzes the input.
+4. The application displays whether the traffic is **Normal** or **Malicious**.
+
+## 📂 Project Structure
+
+```
+IDS-project/
+│── src/
+│── public/
+│── functions/
+│── README.md
+│── package.json
+```
+
+## 📈 Future Enhancements
+
+- Support multiple ML models
+- Network traffic visualization dashboard
+- Attack category prediction
+- Real-time packet monitoring
+- User authentication
+- Cloud deployment
+
+## 👩‍💻 Author
+
+**Sharanya Udayakumar**
+
+GitHub: https://github.com/sharanyaudayakumar7-ai
